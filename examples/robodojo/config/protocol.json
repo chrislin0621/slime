@@ -1,0 +1,13 @@
+{
+  "schema": "step372-horizon-v1",
+  "source": "user_initial_v1",
+  "max_policy_turns": 500,
+  "alpha": 0.05,
+  "task_efficiency_budget": {
+    "build_tower": 120,
+    "classify_objects": 120,
+    "deposit_coin": 120,
+    "pick_from_conveyor_by_image": 120,
+    "sweep_blocks": 120
+  }
+}

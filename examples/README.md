@@ -4,6 +4,7 @@ These examples provide concrete examples to leverage slime in your own RL workfl
 
 ## Directory Structure
 
+- **[robodojo](./robodojo/README.md)**: Online RoboDojo tool-use GRPO with native SGLang, host-verified rewards, and isolated simulator episodes.
 - **[coding_agent_rl](./coding_agent_rl)**: Qwen3.8-27B coding-agent RL on Xiaomi MiMo SWE data — Claude Code edits code in sunabako sandboxes, and a fresh sandbox runs the official tests on the resulting `git diff`.
 - **[eval_multi_task](./eval_multi_task)**: Example for supporting evaluation multiple tasks with different configs.
 - **[fully_async](./fully_async)**: Demonstrates fully asynchronous rollout generation for higher efficiency.
