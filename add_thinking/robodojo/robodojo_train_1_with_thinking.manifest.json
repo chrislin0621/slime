@@ -1,0 +1,825 @@
+{
+  "annotation_type": "synthetic_prefix_grounded_decision_rationale",
+  "original_thinking_recovered": false,
+  "explanation": "Model-generated plausible rationales, not decrypted or authenticated original thinking.",
+  "input": "/mnt/workspace/users/drh/add_thinking/robodojo/robodojo_train_1.txt",
+  "source_sha256": "63e9f3a1b1bd28c420a87cb08ea8bf5b9df61d995f595856516b0f1b78b18dbf",
+  "output": "/mnt/workspace/users/drh/add_thinking/robodojo/robodojo_train_1_with_thinking.txt",
+  "output_sha256": "725c58d87a14ad78bd074215a94c2e65b5857a452d6080147526b857b2cac84f",
+  "model": "gt-6.1-sol-a",
+  "original_agent_model": "gt-6.1-sol-zl",
+  "prompt_version": "prefix-grounded-rationale-v1",
+  "request_sha256": "e79f427f2b70fcda85987acdf1c4ea8fa8f43a9560b53a941bb743e996302e3e",
+  "assistant_messages_annotated": 105,
+  "all_messages_submitted": 212,
+  "all_images_submitted": 41,
+  "image_sha256_in_order": [
+    "f1ce4c44a01759927430f9dc2e1e37290d3b003aeda8284e8a9dc88351290eea",
+    "2b84d8038f608051106217a4e24769eaa16ac1f9404a0445bc86479e72bba4ef",
+    "e5b239a3bd81b69a3f415848e4feb73496dae13eb84dd7b95a96688278b07e35",
+    "5b0399691666b7dfe3491aded5d02dd3787d5e4f4184e88fc77bbd4fa59e1721",
+    "514c37ac6728934a427b1fa05b3f4f97ebae9d2970bf72156a602d8156226664",
+    "b0ed8c920150d9356b333af3595df886a6c9cc18d8decdb989d85ee56fc53a42",
+    "b2bb238673b252288b882f71fb17c6cacc1f8bc9023691e689f7f82c910e24d7",
+    "8c0d1ed2d33f3ac5af2ca1234b08ae23ff4abcce70e7b78acedf9a9b8b8f2c1d",
+    "76bf9f3e47211a8b4672aff72a68ce2d6b25d6b33a80a9300fecada835d890f0",
+    "b83a5eb392c056cc23ec08f940239adc676ad7d754560e7539ac3a39a07f191e",
+    "16cf13407401fb3e5e98872221bd7c2c0f7bda100d80a727b8da080e24a052f1",
+    "bec38fe2eece5e6628381fa69131e6813a07076fe2ea1bf2b500bdd7e93fe908",
+    "58b759c96b881a951e410a4bb269a1791b97f3efd4813d7b47ecda27afbe7b72",
+    "757933f1b8e9201fc1f7f823d3a5ef221ae98b898541e9b5ed3392c9e8057f64",
+    "c8ebc8e99facd28870d26c490253acac91ff8542df03da1eb0402d1ad7aeac3f",
+    "6e948d5342a32b68291abf787b879209fbc07646a278f4f4e1a275897717b154",
+    "ed155e8110fd7da42c3d441bff6d93a81f99172acdda45b544334facf6a5cc50",
+    "121d3279c279ac0d4b0a5734768e3710b26cee0fecbffec2f6f1db32a98bcfac",
+    "319856f9d5e53fd3be880d6db73f51f40e56c4246e3ab84e5407c9ba47453950",
+    "d5dcaa7b016b79528e596746d9948082b02d3ee5d2b277203f9ed305f86861be",
+    "551ad27fd1fb2d8e68b61cbf8ca5be16d5f8c68162b99b2d0aed2b5ce488aab3",
+    "4f7855ae29ebbbd29e4782e35c1d203b3815c1f60dc566139461cd436c099f78",
+    "b9c2f64fcf12aaae6799bfaaa72fe3d518597a576da7c592ccc638432bb5e3a7",
+    "ea472d002419586af35641355d8ffcefd1c19f3e602086f20b4191f2fd97ce74",
+    "3fd38bc5f320b0c422efe8f764636aab7c10ab574082120e93c0dc07131c1c38",
+    "f0bd3e0e10bfa00343e1b8b9e715da2f36648cbfe039ac75d42d485a8c0d73a4",
+    "c9700a51b1171ca100fc88fc641ff0192940fc687e5dd61f2297ccfe792a3397",
+    "9f3204fdd331a8dd6d121214ffa99016b0751983af9461f099949d67d9c9e5ed",
+    "afde5646bd9525a412910481f29244c9d2b759ee97f34cbdec3b6619111d33ab",
+    "41a135501e3a6bacb37bd3566153df207749f7182b0e0fe01336d0f27aa70e4a",
+    "b208ff3baeefc915882b8dde7a4c3f6ed668960815497c326d9594df84e263fa",
+    "3f9011ab0e6d8f08f704eea5ecff3837548fe9625a0ce32487b00bc3dccfc348",
+    "c4477646426da46c3b8a11ca7c88a92d9ed80cb721c16398f627e93a80f10a69",
+    "3d88eb5b25e59c80590ef32c54a1acdd23c297fbeab97cb53b3982b53f42e018",
+    "16f07f55d5dc1e6ff1c7353e2626ddaa8e2016cbcb137edbe49961cbc08a82ed",
+    "6afa5bd8cbc00f55506733af8885efc39598dce5e070f8c172366505315713ae",
+    "cdddccf17cd9998c15bfc5f08798b693ac9585e5a7782e901cba8835605269ae",
+    "999605592d69f7baeec2795fa7f268bfaeb04e76454f48c5eac5df0405a83157",
+    "c01a2e6dfe754ff97fb5cebb081d1846d1fd56445d6eb0710f4055e7c5d9f2c7",
+    "d1e5a8af4f068d3e1e884997e03849874183babf75aed3f552b7c1ede2c6d910",
+    "2b1909645f8994bd3c92790763fec5ea3a5ea67fa31a29092c345e6104b6ff35"
+  ],
+  "response": {
+    "id": "resp_02e509ecc93c9e6f016b0fe3af47ec81909ab69bd7dcce2dbc",
+    "model": "gpt-6.1-sol",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 104639,
+      "input_tokens_details": {
+        "cache_write_tokens": 104636,
+        "cached_tokens": 0
+      },
+      "output_tokens": 10162,
+      "output_tokens_details": {
+        "reasoning_tokens": 3624
+      },
+      "total_tokens": 114801
+    },
+    "incomplete_details": null,
+    "error": null
+  },
+  "cached_generation_used": false,
+  "validation": {
+    "all_indices_present": true,
+    "only_think_blocks_changed": true,
+    "evidence_indices_strictly_before_target": true,
+    "semantic_no_hindsight_guarantee": false
+  },
+  "causality_note": "Prefix-only grounding is prompted and evidence-index constraints are checked; semantic absence of hindsight requires review.",
+  "evidence": [
+    {
+      "conversation_index": 3,
+      "evidence_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "conversation_index": 5,
+      "evidence_indices": [
+        2,
+        4
+      ]
+    },
+    {
+      "conversation_index": 7,
+      "evidence_indices": [
+        6
+      ]
+    },
+    {
+      "conversation_index": 9,
+      "evidence_indices": [
+        8
+      ]
+    },
+    {
+      "conversation_index": 11,
+      "evidence_indices": [
+        8,
+        10
+      ]
+    },
+    {
+      "conversation_index": 13,
+      "evidence_indices": [
+        12
+      ]
+    },
+    {
+      "conversation_index": 15,
+      "evidence_indices": [
+        14,
+        10
+      ]
+    },
+    {
+      "conversation_index": 17,
+      "evidence_indices": [
+        14,
+        16
+      ]
+    },
+    {
+      "conversation_index": 19,
+      "evidence_indices": [
+        18,
+        16
+      ]
+    },
+    {
+      "conversation_index": 21,
+      "evidence_indices": [
+        20,
+        18
+      ]
+    },
+    {
+      "conversation_index": 23,
+      "evidence_indices": [
+        22
+      ]
+    },
+    {
+      "conversation_index": 25,
+      "evidence_indices": [
+        24,
+        18
+      ]
+    },
+    {
+      "conversation_index": 27,
+      "evidence_indices": [
+        26,
+        24,
+        14
+      ]
+    },
+    {
+      "conversation_index": 29,
+      "evidence_indices": [
+        28,
+        26
+      ]
+    },
+    {
+      "conversation_index": 31,
+      "evidence_indices": [
+        30
+      ]
+    },
+    {
+      "conversation_index": 33,
+      "evidence_indices": [
+        32,
+        30,
+        24
+      ]
+    },
+    {
+      "conversation_index": 35,
+      "evidence_indices": [
+        18,
+        32,
+        34
+      ]
+    },
+    {
+      "conversation_index": 37,
+      "evidence_indices": [
+        12,
+        14,
+        18,
+        32,
+        36
+      ]
+    },
+    {
+      "conversation_index": 39,
+      "evidence_indices": [
+        38
+      ]
+    },
+    {
+      "conversation_index": 41,
+      "evidence_indices": [
+        40
+      ]
+    },
+    {
+      "conversation_index": 43,
+      "evidence_indices": [
+        42
+      ]
+    },
+    {
+      "conversation_index": 45,
+      "evidence_indices": [
+        44,
+        38,
+        36,
+        12
+      ]
+    },
+    {
+      "conversation_index": 47,
+      "evidence_indices": [
+        46
+      ]
+    },
+    {
+      "conversation_index": 49,
+      "evidence_indices": [
+        48
+      ]
+    },
+    {
+      "conversation_index": 51,
+      "evidence_indices": [
+        50
+      ]
+    },
+    {
+      "conversation_index": 53,
+      "evidence_indices": [
+        52,
+        50,
+        32,
+        26
+      ]
+    },
+    {
+      "conversation_index": 55,
+      "evidence_indices": [
+        52,
+        54
+      ]
+    },
+    {
+      "conversation_index": 57,
+      "evidence_indices": [
+        56
+      ]
+    },
+    {
+      "conversation_index": 59,
+      "evidence_indices": [
+        58
+      ]
+    },
+    {
+      "conversation_index": 61,
+      "evidence_indices": [
+        60,
+        58,
+        32
+      ]
+    },
+    {
+      "conversation_index": 63,
+      "evidence_indices": [
+        62,
+        60,
+        32
+      ]
+    },
+    {
+      "conversation_index": 65,
+      "evidence_indices": [
+        64
+      ]
+    },
+    {
+      "conversation_index": 67,
+      "evidence_indices": [
+        66
+      ]
+    },
+    {
+      "conversation_index": 69,
+      "evidence_indices": [
+        68,
+        66,
+        32
+      ]
+    },
+    {
+      "conversation_index": 71,
+      "evidence_indices": [
+        70
+      ]
+    },
+    {
+      "conversation_index": 73,
+      "evidence_indices": [
+        72
+      ]
+    },
+    {
+      "conversation_index": 75,
+      "evidence_indices": [
+        74,
+        62,
+        54,
+        18,
+        34
+      ]
+    },
+    {
+      "conversation_index": 77,
+      "evidence_indices": [
+        76,
+        34,
+        18,
+        62
+      ]
+    },
+    {
+      "conversation_index": 79,
+      "evidence_indices": [
+        74,
+        78,
+        18,
+        26
+      ]
+    },
+    {
+      "conversation_index": 81,
+      "evidence_indices": [
+        80
+      ]
+    },
+    {
+      "conversation_index": 83,
+      "evidence_indices": [
+        82
+      ]
+    },
+    {
+      "conversation_index": 85,
+      "evidence_indices": [
+        84
+      ]
+    },
+    {
+      "conversation_index": 87,
+      "evidence_indices": [
+        86,
+        84,
+        78,
+        26
+      ]
+    },
+    {
+      "conversation_index": 89,
+      "evidence_indices": [
+        88
+      ]
+    },
+    {
+      "conversation_index": 91,
+      "evidence_indices": [
+        90
+      ]
+    },
+    {
+      "conversation_index": 93,
+      "evidence_indices": [
+        92,
+        90,
+        32,
+        36
+      ]
+    },
+    {
+      "conversation_index": 95,
+      "evidence_indices": [
+        94,
+        92,
+        26
+      ]
+    },
+    {
+      "conversation_index": 97,
+      "evidence_indices": [
+        96
+      ]
+    },
+    {
+      "conversation_index": 99,
+      "evidence_indices": [
+        98
+      ]
+    },
+    {
+      "conversation_index": 101,
+      "evidence_indices": [
+        100,
+        98,
+        94,
+        26
+      ]
+    },
+    {
+      "conversation_index": 103,
+      "evidence_indices": [
+        102
+      ]
+    },
+    {
+      "conversation_index": 105,
+      "evidence_indices": [
+        104
+      ]
+    },
+    {
+      "conversation_index": 107,
+      "evidence_indices": [
+        106,
+        104,
+        26,
+        32
+      ]
+    },
+    {
+      "conversation_index": 109,
+      "evidence_indices": [
+        108
+      ]
+    },
+    {
+      "conversation_index": 111,
+      "evidence_indices": [
+        110,
+        26
+      ]
+    },
+    {
+      "conversation_index": 113,
+      "evidence_indices": [
+        112,
+        110,
+        26
+      ]
+    },
+    {
+      "conversation_index": 115,
+      "evidence_indices": [
+        114
+      ]
+    },
+    {
+      "conversation_index": 117,
+      "evidence_indices": [
+        116
+      ]
+    },
+    {
+      "conversation_index": 119,
+      "evidence_indices": [
+        118,
+        116,
+        32
+      ]
+    },
+    {
+      "conversation_index": 121,
+      "evidence_indices": [
+        118,
+        116,
+        120
+      ]
+    },
+    {
+      "conversation_index": 123,
+      "evidence_indices": [
+        122
+      ]
+    },
+    {
+      "conversation_index": 125,
+      "evidence_indices": [
+        124
+      ]
+    },
+    {
+      "conversation_index": 127,
+      "evidence_indices": [
+        126,
+        124,
+        32
+      ]
+    },
+    {
+      "conversation_index": 129,
+      "evidence_indices": [
+        126,
+        128,
+        120,
+        26
+      ]
+    },
+    {
+      "conversation_index": 131,
+      "evidence_indices": [
+        130
+      ]
+    },
+    {
+      "conversation_index": 133,
+      "evidence_indices": [
+        132
+      ]
+    },
+    {
+      "conversation_index": 135,
+      "evidence_indices": [
+        134,
+        132,
+        118
+      ]
+    },
+    {
+      "conversation_index": 137,
+      "evidence_indices": [
+        136
+      ]
+    },
+    {
+      "conversation_index": 139,
+      "evidence_indices": [
+        138
+      ]
+    },
+    {
+      "conversation_index": 141,
+      "evidence_indices": [
+        140,
+        138
+      ]
+    },
+    {
+      "conversation_index": 143,
+      "evidence_indices": [
+        142,
+        138,
+        140
+      ]
+    },
+    {
+      "conversation_index": 145,
+      "evidence_indices": [
+        144
+      ]
+    },
+    {
+      "conversation_index": 147,
+      "evidence_indices": [
+        146
+      ]
+    },
+    {
+      "conversation_index": 149,
+      "evidence_indices": [
+        148,
+        146,
+        118,
+        78
+      ]
+    },
+    {
+      "conversation_index": 151,
+      "evidence_indices": [
+        150
+      ]
+    },
+    {
+      "conversation_index": 153,
+      "evidence_indices": [
+        152
+      ]
+    },
+    {
+      "conversation_index": 155,
+      "evidence_indices": [
+        154,
+        152,
+        32
+      ]
+    },
+    {
+      "conversation_index": 157,
+      "evidence_indices": [
+        154,
+        156,
+        30,
+        24
+      ]
+    },
+    {
+      "conversation_index": 159,
+      "evidence_indices": [
+        158
+      ]
+    },
+    {
+      "conversation_index": 161,
+      "evidence_indices": [
+        154,
+        156,
+        160
+      ]
+    },
+    {
+      "conversation_index": 163,
+      "evidence_indices": [
+        162
+      ]
+    },
+    {
+      "conversation_index": 165,
+      "evidence_indices": [
+        164
+      ]
+    },
+    {
+      "conversation_index": 167,
+      "evidence_indices": [
+        166,
+        164,
+        32,
+        160
+      ]
+    },
+    {
+      "conversation_index": 169,
+      "evidence_indices": [
+        168,
+        166,
+        160
+      ]
+    },
+    {
+      "conversation_index": 171,
+      "evidence_indices": [
+        170
+      ]
+    },
+    {
+      "conversation_index": 173,
+      "evidence_indices": [
+        172
+      ]
+    },
+    {
+      "conversation_index": 175,
+      "evidence_indices": [
+        174,
+        172,
+        160,
+        34
+      ]
+    },
+    {
+      "conversation_index": 177,
+      "evidence_indices": [
+        176
+      ]
+    },
+    {
+      "conversation_index": 179,
+      "evidence_indices": [
+        178
+      ]
+    },
+    {
+      "conversation_index": 181,
+      "evidence_indices": [
+        180,
+        178,
+        160,
+        34
+      ]
+    },
+    {
+      "conversation_index": 183,
+      "evidence_indices": [
+        182
+      ]
+    },
+    {
+      "conversation_index": 185,
+      "evidence_indices": [
+        184
+      ]
+    },
+    {
+      "conversation_index": 187,
+      "evidence_indices": [
+        186,
+        184
+      ]
+    },
+    {
+      "conversation_index": 189,
+      "evidence_indices": [
+        188
+      ]
+    },
+    {
+      "conversation_index": 191,
+      "evidence_indices": [
+        190
+      ]
+    },
+    {
+      "conversation_index": 193,
+      "evidence_indices": [
+        192,
+        190,
+        184,
+        168
+      ]
+    },
+    {
+      "conversation_index": 195,
+      "evidence_indices": [
+        194
+      ]
+    },
+    {
+      "conversation_index": 197,
+      "evidence_indices": [
+        196
+      ]
+    },
+    {
+      "conversation_index": 199,
+      "evidence_indices": [
+        198,
+        196,
+        8
+      ]
+    },
+    {
+      "conversation_index": 201,
+      "evidence_indices": [
+        200
+      ]
+    },
+    {
+      "conversation_index": 203,
+      "evidence_indices": [
+        202
+      ]
+    },
+    {
+      "conversation_index": 205,
+      "evidence_indices": [
+        204,
+        202,
+        45,
+        20,
+        8
+      ]
+    },
+    {
+      "conversation_index": 207,
+      "evidence_indices": [
+        206
+      ]
+    },
+    {
+      "conversation_index": 209,
+      "evidence_indices": [
+        208,
+        204
+      ]
+    },
+    {
+      "conversation_index": 211,
+      "evidence_indices": [
+        210,
+        208,
+        204
+      ]
+    }
+  ]
+}

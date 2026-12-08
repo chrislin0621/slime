@@ -1,0 +1,19 @@
+{
+  "id": "resp_02e509ecc93c9e6f016b0fe3af47ec81909ab69bd7dcce2dbc",
+  "model": "gpt-6.1-sol",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 104639,
+    "input_tokens_details": {
+      "cache_write_tokens": 104636,
+      "cached_tokens": 0
+    },
+    "output_tokens": 10162,
+    "output_tokens_details": {
+      "reasoning_tokens": 3624
+    },
+    "total_tokens": 114801
+  },
+  "incomplete_details": null,
+  "error": null
+}

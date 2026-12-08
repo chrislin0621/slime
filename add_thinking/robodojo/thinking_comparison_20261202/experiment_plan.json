@@ -1,0 +1,49 @@
+{
+  "version": "long-rationale-blind-comparison-v1",
+  "models": [
+    "cl-fa-5-2-a",
+    "cl-op-5-5-a",
+    "ge-4-ar-a",
+    "gt-6.2-as-a",
+    "gt-6.2-sol-a"
+  ],
+  "assistant_messages": 105,
+  "source_messages": 212,
+  "images": 41,
+  "batches_per_model": 3,
+  "category_counts": {
+    "planning": 29,
+    "poll": 26,
+    "vision": 24,
+    "action": 24,
+    "completion": 2
+  },
+  "blind_cases": [
+    3,
+    13,
+    17,
+    25,
+    37,
+    61,
+    63,
+    79,
+    85,
+    101,
+    111,
+    113,
+    115,
+    135,
+    141,
+    149,
+    167,
+    173,
+    175,
+    187,
+    203,
+    205,
+    207,
+    211
+  ],
+  "source_sha256": "63e9f3a1b1bd28c420a87cb08ea8bf5b9df61d995f595856516b0f1b78b18dbf",
+  "key_policy": "Explicit environment variable or hidden getpass; never written to disk."
+}

@@ -1,0 +1,3 @@
+model,mean_words,median_words,total_words,target_length_fraction,repeated_sentence_fraction,raw_quality_score,quality_score
+gt-6.2-as-a,170.5,183,17898,0.8667,0.0,99.83,99.83
+gt-6.2-sol-a,171.1,190,17965,0.7619,0.0,99.47,99.47

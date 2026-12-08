@@ -1,0 +1,60 @@
+{
+  "source_sha256": "63e9f3a1b1bd28c420a87cb08ea8bf5b9df61d995f595856516b0f1b78b18dbf",
+  "source_unchanged": true,
+  "source_messages": 212,
+  "source_images": 41,
+  "completed_models": [
+    {
+      "model": "gt-6.2-as-a",
+      "annotated_messages": 105,
+      "only_think_blocks_changed": true,
+      "all_length_floors_pass": true,
+      "all_evidence_indices_are_earlier": true,
+      "images_unchanged": 41,
+      "output_sha256": "ab8b4e12a29f5ded40fcb032ce5ea56d4b696150ef65a0ba338a41ebae0ce770",
+      "metrics": {
+        "total_words": 17898,
+        "mean_words": 170.5,
+        "median_words": 183,
+        "min_words": 73,
+        "max_words": 265,
+        "target_length_fraction": 0.8667,
+        "repeated_sentence_fraction": 0.0,
+        "category_mean_words": {
+          "planning": 189.6,
+          "poll": 77.8,
+          "vision": 181,
+          "action": 240.3,
+          "completion": 133
+        }
+      }
+    },
+    {
+      "model": "gt-6.2-sol-a",
+      "annotated_messages": 105,
+      "only_think_blocks_changed": true,
+      "all_length_floors_pass": true,
+      "all_evidence_indices_are_earlier": true,
+      "images_unchanged": 41,
+      "output_sha256": "93f06dd507beeb3266a33ed85298dde75f308bfa95ff88ed685b741a420e2bbe",
+      "metrics": {
+        "total_words": 17965,
+        "mean_words": 171.1,
+        "median_words": 190,
+        "min_words": 63,
+        "max_words": 264,
+        "target_length_fraction": 0.7619,
+        "repeated_sentence_fraction": 0.0,
+        "category_mean_words": {
+          "planning": 196,
+          "poll": 70.5,
+          "vision": 185.1,
+          "action": 240.4,
+          "completion": 118
+        }
+      }
+    }
+  ],
+  "recommended_file_verified": true,
+  "scope": "Structural and length checks only; semantic factuality requires separate review."
+}

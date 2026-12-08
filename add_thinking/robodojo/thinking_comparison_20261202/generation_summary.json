@@ -1,0 +1,23 @@
+{
+  "completed": [
+    "gt-6.2-as-a",
+    "gt-6.2-sol-a"
+  ],
+  "failures": [
+    {
+      "model": "cl-fa-5-2-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"1796206297483bc7ae385cd084465b3599c0cc76b8e82\",\"result\":null}"
+    },
+    {
+      "model": "cl-op-5-5-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"17962062974857253d37bb34e49cea631987530dd6f0d\",\"result\":null}"
+    },
+    {
+      "model": "ge-4-ar-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"1796205804209f68b3155b7d440f796654ba8fcf29a35\",\"result\":null}"
+    }
+  ]
+}

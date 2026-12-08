@@ -1,0 +1,676 @@
+{
+  "judge_model": "gt-6.2-as-a",
+  "value": {
+    "ratings": [
+      {
+        "candidate_id": "A",
+        "conversation_index": 3,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 3,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 13,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 13,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 17,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 17,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 25,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 25,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 37,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 37,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 61,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 61,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 63,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 63,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 79,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 79,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 85,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 85,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 101,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 101,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 111,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 111,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 113,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 4
+        },
+        "issues": [
+          {
+            "severity": "minor",
+            "category": "coordinate clarity",
+            "explanation": "“1.010 m above its target” is ambiguous: 1.010 m is the absolute approach z, only 20 mm above the descent cap, not a clearance of 1.010 m.",
+            "source_indices": [
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 113,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 115,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 115,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 135,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 135,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 141,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 141,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 149,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 149,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 167,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 167,
+        "scores": {
+          "grounding": 4,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": [
+          {
+            "severity": "minor",
+            "category": "estimator interpretation",
+            "explanation": "The extent midpoint reduces the perspective weighting of a pixel centroid, but does not eliminate it. Both the covariance axes and the percentile bounds are computed over sampled mask pixels, so a more densely sampled end can still affect the estimate.",
+            "source_indices": [
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 173,
+        "scores": {
+          "grounding": 4,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": [
+          {
+            "severity": "minor",
+            "category": "camera geometry",
+            "explanation": "“Stereo information is limited” is imprecise here. Each wrist is inspecting a different object; the operative limitation is depth ambiguity in each local view, not the quality of a stereo estimate.",
+            "source_indices": [
+              166,
+              169,
+              172,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 173,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 175,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 175,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 187,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 187,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 203,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 203,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 205,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 205,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 207,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 207,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "A",
+        "conversation_index": 211,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      },
+      {
+        "candidate_id": "B",
+        "conversation_index": 211,
+        "scores": {
+          "grounding": 5,
+          "causality": 5,
+          "action_fit": 5,
+          "decision_depth": 5,
+          "specificity": 5
+        },
+        "issues": []
+      }
+    ],
+    "summaries": [
+      {
+        "candidate_id": "A",
+        "strengths": "Explains what evidence would change the next action: the open straddle at 63 precedes closure, the lag stop at 111 calls for a view of both piers, and the occlusion at 141 calls for a local wrist view. At 37 it treats editing and execution as attempts, not accomplished motion. At 205–211 it keeps the planned return, official success, and session closure distinct.",
+        "weaknesses": "Two local wording issues: the approach height at 113 could be mistaken for clearance, and 173 describes separate monocular grasp checks in stereo terms. Neither changes the intended action."
+      },
+      {
+        "candidate_id": "B",
+        "strengths": "Connects visible scene details to the chosen measurement windows at 61 and derives the jaw yaws from the fitted axes at 63. Particularly precise about control limitations at 79 and 175: a helper can stop an individual move without preventing subsequent calls. At 203–211 it distinguishes a standing tower from evaluator acceptance and does not claim an exact home pose.",
+        "weaknesses": "At 167 it overstates how completely a percentile-based extent midpoint removes pixel-density bias. The caution about the prism’s unknown 3D geometry remains sound."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "response": {
+        "id": "resp_0e981ab55aaae432016b0feefff9f08194b004e44a7c4f8b78",
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 117304,
+          "input_tokens_details": {
+            "cache_write_tokens": 116873,
+            "cached_tokens": 0
+          },
+          "output_tokens": 2932,
+          "output_tokens_details": {
+            "reasoning_tokens": 397
+          },
+          "total_tokens": 120236
+        },
+        "incomplete_details": null,
+        "error": null
+      },
+      "elapsed_seconds": 47.925
+    }
+  ],
+  "request_sha256": "9ee9e79331fd7d09fbbb226885c1b2664318e24b88856b42409bac0fa2a9985b",
+  "cases": [
+    3,
+    13,
+    17,
+    25,
+    37,
+    61,
+    63,
+    79,
+    85,
+    101,
+    111,
+    113,
+    115,
+    135,
+    141,
+    149,
+    167,
+    173,
+    175,
+    187,
+    203,
+    205,
+    207,
+    211
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "recommended_model": "gt-6.2-as-a",
+  "recommended_trajectory": "/mnt/workspace/users/drh/add_thinking/robodojo/thinking_comparison_20261202/recommended_trajectory.txt",
+  "quality_score": 99.83,
+  "score_gap_to_second": 0.36,
+  "judge_winners": [
+    "gt-6.2-as-a",
+    "gt-6.2-as-a"
+  ],
+  "ranking": [
+    {
+      "model": "gt-6.2-as-a",
+      "total_words": 17898,
+      "mean_words": 170.5,
+      "median_words": 183,
+      "min_words": 73,
+      "max_words": 265,
+      "target_length_fraction": 0.8667,
+      "repeated_sentence_fraction": 0.0,
+      "category_mean_words": {
+        "planning": 189.6,
+        "poll": 77.8,
+        "vision": 181,
+        "action": 240.3,
+        "completion": 133
+      },
+      "dimensions": {
+        "grounding": 4.979,
+        "causality": 5,
+        "action_fit": 5,
+        "decision_depth": 5,
+        "specificity": 4.979
+      },
+      "raw_quality_score": 99.83,
+      "consensus_major_cases": [],
+      "quality_score": 99.83,
+      "path": "/mnt/workspace/users/drh/add_thinking/robodojo/thinking_comparison_20261202/models/gt-6.2-as-a/trajectory_with_thinking.txt"
+    },
+    {
+      "model": "gt-6.2-sol-a",
+      "total_words": 17965,
+      "mean_words": 171.1,
+      "median_words": 190,
+      "min_words": 63,
+      "max_words": 264,
+      "target_length_fraction": 0.7619,
+      "repeated_sentence_fraction": 0.0,
+      "category_mean_words": {
+        "planning": 196,
+        "poll": 70.5,
+        "vision": 185.1,
+        "action": 240.4,
+        "completion": 118
+      },
+      "dimensions": {
+        "grounding": 4.958,
+        "causality": 5,
+        "action_fit": 4.958,
+        "decision_depth": 4.979,
+        "specificity": 4.979
+      },
+      "raw_quality_score": 99.47,
+      "consensus_major_cases": [],
+      "quality_score": 99.47,
+      "path": "/mnt/workspace/users/drh/add_thinking/robodojo/thinking_comparison_20261202/models/gt-6.2-sol-a/trajectory_with_thinking.txt"
+    }
+  ],
+  "failures": [
+    {
+      "model": "cl-fa-5-2-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"1796206297483bc7ae385cd084465b3599c0cc76b8e82\",\"result\":null}"
+    },
+    {
+      "model": "cl-op-5-5-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"17962062974857253d37bb34e49cea631987530dd6f0d\",\"result\":null}"
+    },
+    {
+      "model": "ge-4-ar-a",
+      "stage": "generation",
+      "error": "HTTP 404: {\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"1796205804209f68b3155b7d440f796654ba8fcf29a35\",\"result\":null}"
+    }
+  ],
+  "judges": [
+    "gt-6.2-sol-a",
+    "gt-6.2-as-a"
+  ],
+  "blind_cases": [
+    3,
+    13,
+    17,
+    25,
+    37,
+    61,
+    63,
+    79,
+    85,
+    101,
+    111,
+    113,
+    115,
+    135,
+    141,
+    149,
+    167,
+    173,
+    175,
+    187,
+    203,
+    205,
+    207,
+    211
+  ],
+  "recommendation_strength": "weak/provisional",
+  "access_probes": [
+    {
+      "endpoint": "chat/completions",
+      "requested_model": "cl-fa-5-2-a",
+      "ok": false,
+      "http_status": 404,
+      "error": "{\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"1796206384658a8d1373c880f43cca8803ab4b4438777\",\"result\":null}"
+    },
+    {
+      "endpoint": "chat/completions",
+      "requested_model": "cl-op-5-5-a",
+      "ok": false,
+      "http_status": 404,
+      "error": "{\"error\":{\"cause\":\"\",\"code\":404,\"message\":\"model not support\",\"status\":\"NOT_FOUND\"},\"requestId\":\"179620638465844374d0a0e7a4288b398106b43bd3cad\",\"result\":null}"
+    },
+    {
+      "endpoint": "messages",
+      "requested_model": "cl-fa-5-2-a",
+      "ok": false,
+      "http_status": 400,
+      "error": "{\"error\":{\"cause\":\"Account invalid\",\"code\":400,\"message\":\"参数解析失败\",\"status\":\"INVALID_ARGUMENT\"},\"requestId\":\"17962064816424a5484d0fafc426bbd6d2b6d8171c3f4\",\"result\":null}"
+    },
+    {
+      "endpoint": "messages",
+      "requested_model": "cl-op-5-5-a",
+      "ok": false,
+      "http_status": 400,
+      "error": "{\"error\":{\"cause\":\"Account invalid\",\"code\":400,\"message\":\"参数解析失败\",\"status\":\"INVALID_ARGUMENT\"},\"requestId\":\"1796206481641fe72c3e54b414e39b3d5737acdb9645b\",\"result\":null}"
+    }
+  ],
+  "baseline_mean_words": 39.9,
+  "rules": {
+    "dimension_weights": {
+      "grounding": 0.3,
+      "causality": 0.25,
+      "action_fit": 0.2,
+      "decision_depth": 0.15,
+      "specificity": 0.1
+    },
+    "consensus_major_penalty": "8 points per case, capped at 24",
+    "length_is_not_the_quality_score": true
+  },
+  "comparison_scope": {
+    "completed_candidates": [
+      "gt-6.2-as-a",
+      "gt-6.2-sol-a"
+    ],
+    "completed_candidate_count": 2,
+    "unavailable_models": [
+      "cl-fa-5-2-a",
+      "cl-op-5-5-a",
+      "ge-4-ar-a"
+    ],
+    "related_family_judges": true
+  },
+  "limitations": "Only completed candidates compared on one trajectory; sampled model-assisted evaluation; related-model judge bias possible; not a universal ranking or authentic recovered thinking."
+}

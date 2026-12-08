@@ -1,0 +1,9 @@
+{
+  "corrections": {
+    "cl-fa-5.2-a": "cl-fa-5-2-a",
+    "cl-op-5.5-a": "cl-op-5-5-a"
+  },
+  "reason": "User corrected model_name.txt; retry the exact new names using the same user-provided key.",
+  "original_failures_preserved": true,
+  "final_comparison_uses_current_model_name_file": true
+}
